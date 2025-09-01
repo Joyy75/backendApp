@@ -1,0 +1,3 @@
+npx tailwindcss -i ./input.css -o ./app.css --watch
+
+php -S localhost:9000
